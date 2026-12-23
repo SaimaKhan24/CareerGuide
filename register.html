@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | AI Career Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-page">
+
+    <div class="auth-container">
+
+        <div class="auth-brand">
+            <h1>AI Career Guide</h1>
+            <p>Your career story starts with you.</p>
+        </div>
+
+        <div class="auth-card">
+
+            <h2>Create Account</h2>
+            <p class="auth-subtitle">
+                Start discovering your career possibilities.
+            </p>
+
+            <form id="registerForm">
+
+                <label for="registerName">Full Name</label>
+                <input type="text" id="registerName"
+                       placeholder="Enter your name" required>
+
+                <label for="registerEmail">Email Address</label>
+                <input type="email" id="registerEmail"
+                       placeholder="Enter your email" required>
+
+                <label for="registerPassword">Password</label>
+                <input type="password" id="registerPassword"
+                       placeholder="Create a password"
+                       minlength="6" required>
+
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword"
+                       placeholder="Re-enter your password"
+                       minlength="6" required>
+
+                <button type="submit" class="auth-button">
+                    Create Account
+                </button>
+
+                <p id="registerMessage" class="auth-message"></p>
+
+            </form>
+
+            <p class="auth-switch">
+                Already have an account?
+                <a href="login.html">Login here</a>
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="auth.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en" data-private>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore careers based on your skills, interests and preferences.">
+
+    <title>CareerGuide | Find Your Direction</title>
+
+    <script src="auth.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="app-sidebar">
+
+        <a href="#home" class="brand sidebar-brand">
+            <span class="brand-mark">C.</span>
+            <span>career<span class="brand-light">guide</span></span>
+        </a>
+
+        <p class="sidebar-label">WORKSPACE</p>
+
+        <nav class="sidebar-nav">
+
+            <a href="#home" class="sidebar-link active">
+                <span>⌂</span>
+                Home
+            </a>
+
+            <a href="#dashboard" class="sidebar-link">
+                <span>▦</span>
+                Overview
+            </a>
+
+            <a href="#assessment" class="sidebar-link">
+                <span>✧</span>
+                Career Test
+            </a>
+
+            <a href="#results" class="sidebar-link">
+                <span>↗</span>
+                Career Matches
+            </a>
+
+            <a href="#skillGapSection" class="sidebar-link">
+                <span>◇</span>
+                Skill Analysis
+            </a>
+
+            <a href="#learningPlanSection" class="sidebar-link">
+                <span>▤</span>
+                Learning Plan
+            </a>
+
+            <a href="#chatbot" class="sidebar-link">
+                <span>✳</span>
+                AI Assistant
+            </a>
+
+            <a href="#about" class="sidebar-link">
+                <span>♡</span>
+                About
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="sidebar-tip">
+                <span>✦</span>
+                <p>Your future is built one small step at a time.</p>
+            </div>
+
+            <div class="sidebar-user">
+
+                <div class="sidebar-user-icon">C.</div>
+
+                <div>
+                    <strong>CareerGuide</strong>
+                    <small>Your career companion</small>
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN WORKSPACE -->
+    <main class="app-main">
+
+        <!-- WORKSPACE HEADER -->
+        <header class="workspace-header">
+
+            <div>
+                <span class="workspace-overline">
+                    CAREER EXPLORATION SPACE
+                </span>
+
+                <h2>Discover your direction.</h2>
+            </div>
+
+            <button
+                class="logout-button"
+                type="button"
+                onclick="logout()">
+
+                Logout ↗
+
+            </button>
+
+        </header>
+
+
+        <!-- WEBSITE CONTENT -->
+        <div class="workspace-content">
+
+
+            <!-- 1. HOME / HERO -->
+            <section class="hero" id="home">
+
+                <div class="hero-content">
+
+                    <span class="eyebrow">
+                        ✳ YOUR FUTURE, YOUR WAY
+                    </span>
+
+                    <h1>
+                        Your career story
+                        <span>starts with you.</span>
+                    </h1>
+
+                    <p>
+                        Not sure what comes next? Discover careers
+                        that match your interests, understand your
+                        strengths and build a path towards the
+                        future you imagine.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="#assessment" class="btn">
+                            Discover my career <span>↗</span>
+                        </a>
+
+                        <a href="#about" class="text-link">
+                            Get to know us →
+                        </a>
+
+                    </div>
+
+                    <div class="hero-note">
+                        <span class="note-dot"></span>
+                        A little guidance can make a big difference.
+                    </div>
+
+                </div>
+
+
+                <div class="hero-visual">
+
+                    <div class="visual-orbit orbit-one"></div>
+                    <div class="visual-orbit orbit-two"></div>
+
+                    <div class="career-illustration">
+
+                        <span class="illustration-spark spark-one">✳</span>
+                        <span class="illustration-spark spark-two">✦</span>
+
+                        <div class="illustration-circle">
+                            <span>✧</span>
+                        </div>
+
+                        <div class="floating-note note-top">
+                            <span>✦</span>
+                            Discover your strengths
+                        </div>
+
+                        <div class="floating-note note-bottom">
+                            <span>↗</span>
+                            Build your future
+                        </div>
+
+                    </div>
+
+                    <div class="visual-caption">
+                        <span>01 / YOUR NEXT CHAPTER</span>
+                        <span>Start exploring →</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- 2. INTRODUCTION STRIP -->
+            <section class="intro-strip">
+
+                <p>YOUR INTERESTS</p>
+                <span>+</span>
+                <p>YOUR STRENGTHS</p>
+                <span>+</span>
+                <p>YOUR POSSIBILITIES</p>
+                <span>=</span>
+                <strong>YOUR CAREER PATH</strong>
+
+            </section>
+
+
+            <!-- 3. DASHBOARD -->
+            <section class="dashboard" id="dashboard">
+
+                <div class="dashboard-main">
+
+                    <!-- DASHBOARD HEADING -->
+                    <div class="dashboard-topbar">
+
+                        <div>
+
+                            <span class="eyebrow">
+                                YOUR PERSONAL SPACE
+                            </span>
+
+                            <h2>Your dashboard.</h2>
+
+                            <p>
+                                A clearer view of your career
+                                exploration journey.
+                            </p>
+
+                        </div>
+
+                        <div class="dashboard-date">
+                            <span>✧</span>
+                            Your journey, your pace
+                        </div>
+
+                    </div>
+
+
+                    <!-- WELCOME CARD -->
+                    <div class="dashboard-welcome">
+
+                        <div>
+
+                            <span class="welcome-label">
+                                WELCOME TO YOUR SPACE
+                            </span>
+
+                            <h3>
+                                Every great future starts with
+                                a little curiosity.
+                            </h3>
+
+                            <p>
+                                Explore your strengths, discover
+                                possibilities and take your next step.
+                            </p>
+
+                            <a href="#assessment" class="welcome-button">
+                                Explore careers <span>↗</span>
+                            </a>
+
+                        </div>
+
+                        <div class="welcome-decoration">
+
+                            <span>✧</span>
+
+                            <strong>YOUR</strong>
+                            <strong>NEXT</strong>
+                            <strong>CHAPTER</strong>
+
+                            <span>begins here ♡</span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DASHBOARD STATISTICS -->
+                    <div class="dashboard-stats">
+
+                        <div class="dashboard-card profile-card">
+
+                            <span class="stat-icon">♙</span>
+
+                            <span class="card-label">
+                                YOUR PROFILE
+                            </span>
+
+                            <h3 id="studentName">
+                                Welcome, Student!
+                            </h3>
+
+                            <p id="studentEducation">
+                                Your education will appear here.
+                            </p>
+
+                        </div>
+
+
+                        <div class="dashboard-card matches-card">
+
+                            <span class="stat-icon">✧</span>
+
+                            <span class="card-label">
+                                POSSIBILITIES
+                            </span>
+
+                            <h3 id="careerCount">0</h3>
+
+                            <p>Career Matches</p>
+
+                        </div>
+
+
+                        <div class="dashboard-card top-career-card">
+
+                            <span class="stat-icon">↗</span>
+
+                            <span class="card-label">
+                                YOUR TOP MATCH
+                            </span>
+
+                            <h3 id="topCareer">
+                                Not Available
+                            </h3>
+
+                            <p>A direction worth exploring.</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DASHBOARD DETAILS -->
+                    <div class="dashboard-bottom-grid">
+
+                        <div class="dashboard-detail-card">
+
+                            <div class="detail-heading">
+                                <span>✦</span>
+                                <h3>Your preferences</h3>
+                            </div>
+
+                            <div class="detail-row">
+
+                                <span>Your interests</span>
+
+                                <strong id="dashboardInterests">
+                                    Not added yet
+                                </strong>
+
+                            </div>
+
+                            <div class="detail-row">
+
+                                <span>Preferred work style</span>
+
+                                <strong id="dashboardWorkStyle">
+                                    Not selected yet
+                                </strong>
+
+                            </div>
+
+                            <div class="detail-row">
+
+                                <span>Last assessment</span>
+
+                                <strong id="lastAssessment">
+                                    Not completed yet
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="dashboard-progress-card">
+
+                            <span class="progress-symbol">✧</span>
+
+                            <span class="card-label">
+                                A LITTLE REMINDER
+                            </span>
+
+                            <h3>
+                                You don't need to have everything
+                                figured out.
+                            </h3>
+
+                            <p>
+                                Career exploration is a journey.
+                                Take your time, learn something new
+                                and keep moving forward.
+                            </p>
+
+                            <a href="#assessment">
+                                Continue your journey →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ASSESSMENT HISTORY: FULL-WIDTH CARD -->
+                    <div class="assessment-history-card">
+
+                        <div class="history-heading">
+
+                            <div>
+
+                                <span class="report-label">
+                                    YOUR JOURNEY
+                                </span>
+
+                                <h3>Assessment History</h3>
+
+                                <p>
+                                    Look back at your previous career discoveries.
+                                </p>
+
+                            </div>
+
+                            <span class="history-count" id="historyCount">
+                                0 Assessments
+                            </span>
+
+                        </div>
+
+                        <div id="assessmentHistoryList">
+
+                            <p class="history-empty">
+                                Your completed assessments will appear here.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+<!-- CAREER ASSESSMENT -->
+<section class="assessment-section" id="assessment">
+
+    <!-- TOP AREA: INTRODUCTION + BOOK -->
+    <div class="assessment-hero">
+
+        <div class="assessment-intro">
+            <span class="eyebrow">LET'S GET TO KNOW YOU</span>
+
+            <h2>There's more to you than a list of skills.</h2>
+
+            <p>
+                Tell us what you enjoy, what you know and what
+                interests you. We'll help you explore possibilities
+                that could be right for you.
+            </p>
+
+            <div class="assessment-points">
+                <p><span>01</span> Share your interests</p>
+                <p><span>02</span> Explore career matches</p>
+                <p><span>03</span> Plan your next steps</p>
+            </div>
+        </div>
+
+        <!-- ORIGINAL BOOK ILLUSTRATION -->
+        <div class="assessment-visual">
+
+            <div class="garden-glow"></div>
+
+            <div class="garden-flower flower-one">✿</div>
+            <div class="garden-flower flower-two">✿</div>
+            <div class="garden-flower flower-three">✿</div>
+
+            <div class="garden-star star-one">✧</div>
+            <div class="garden-star star-two">✦</div>
+            <div class="garden-star star-three">✧</div>
+
+            <div class="garden-butterfly butterfly-one">🦋</div>
+            <div class="garden-butterfly butterfly-two">🦋</div>
+
+            <div class="garden-book">
+                <div class="book-page">
+                    <span>✿</span>
+                    <strong>your</strong>
+                    <strong>next</strong>
+                    <strong>chapter</strong>
+                    <small>begins here ♡</small>
+                </div>
+            </div>
+
+            <div class="garden-caption">
+                <span>GROW AT YOUR OWN PACE</span>
+                <p>Every little step matters.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FULL-WIDTH PROFILE FORM -->
+    <div class="assessment-panel">
+
+        <div class="assessment">
+
+            <div class="form-heading">
+                <span class="form-number">YOUR PROFILE</span>
+                <h2>Let's begin.</h2>
+                <p>There are no wrong answers. Just be yourself.</p>
+            </div>
+
+            <form id="careerForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="name">What should we call you?</label>
+                        <input type="text" id="name"
+                            placeholder="Enter your name"
+                            autocomplete="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="education">What are you studying?</label>
+                        <input type="text" id="education"
+                            placeholder="e.g. B.Tech Computer Science"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="skills">What skills do you have?</label>
+                        <input type="text" id="skills"
+                            placeholder="e.g. Java, Python, HTML"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="interests">What do you enjoy?</label>
+                        <input type="text" id="interests"
+                            placeholder="e.g. Coding, Design, Problem Solving"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="activity">Which activities interest you the most?</label>
+                        <select id="activity" required>
+                            <option value="">Choose your interest</option>
+                            <option value="coding">Building apps and writing code</option>
+                            <option value="data">Working with data and finding patterns</option>
+                            <option value="ai">Exploring AI and new technologies</option>
+                            <option value="design">Designing creative experiences</option>
+                            <option value="security">Solving security-related problems</option>
+                            <option value="cloud">Working with cloud and networks</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="workStyle">What kind of work do you prefer?</label>
+                        <select id="workStyle" required>
+                            <option value="">Choose your work style</option>
+                            <option value="analytical">Analytical and logical work</option>
+                            <option value="creative">Creative and visual work</option>
+                            <option value="technical">Technical and hands-on work</option>
+                            <option value="research">Research and experimentation</option>
+                            <option value="problem-solving">Solving challenging problems</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="priority">What matters most in your future career?</label>
+                        <select id="priority" required>
+                            <option value="">Choose your priority</option>
+                            <option value="innovation">Innovation and learning new things</option>
+                            <option value="creativity">Creativity and freedom</option>
+                            <option value="stability">Job stability and security</option>
+                            <option value="growth">Career growth and opportunities</option>
+                            <option value="impact">Making a positive impact</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit">
+                    Find my career path <span>→</span>
+                </button>
+
+            </form>
+
+            <p class="form-footnote">
+                ✦ Your journey is unique.
+                Your results are a starting point.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- CAREER RESULTS -->
+    <div id="results" aria-live="polite"></div>
+
+</section>
+
+
+
+            <!-- 5. SKILL ANALYSIS AND LEARNING PLAN -->
+            <section class="tools-section" id="tools">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            UNDERSTAND YOUR STRENGTHS
+                        </span>
+
+                        <h2>Know where you stand.</h2>
+
+                        <p>
+                            Find out which skills you already have
+                            and which ones you can develop.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SKILL GAP ANALYSIS -->
+                <div id="skillGapSection">
+
+                    <div class="tool-number">
+                        01 / SKILL DISCOVERY
+                    </div>
+
+                    <h3>What skills are you missing?</h3>
+
+                    <p>
+                        Choose a career and compare its required
+                        skills with the skills in your profile.
+                    </p>
+
+                    <label for="careerSelect">
+                        Choose your career
+                    </label>
+
+                    <select id="careerSelect">
+
+                        <option value="Software Developer">
+                            Software Developer
+                        </option>
+
+                        <option value="Data Analyst">
+                            Data Analyst
+                        </option>
+
+                        <option value="AI/ML Engineer">
+                            AI/ML Engineer
+                        </option>
+
+                        <option value="Web Developer">
+                            Web Developer
+                        </option>
+
+                        <option value="UI/UX Designer">
+                            UI/UX Designer
+                        </option>
+
+                        <option value="Cybersecurity Analyst">
+                            Cybersecurity Analyst
+                        </option>
+
+                        <option value="Cloud Engineer">
+                            Cloud Engineer
+                        </option>
+
+                    </select>
+
+                    <button
+                        type="button"
+                        onclick="checkSkillGap()">
+
+                        Analyse my skills →
+
+                    </button>
+
+                    <div
+                        id="skillGapResult"
+                        aria-live="polite">
+                    </div>
+
+                </div>
+
+
+                <!-- LEARNING PLAN -->
+                <div id="learningPlanSection">
+
+                    <div class="tool-number">
+                        02 / YOUR NEXT STEPS
+                    </div>
+
+                    <h3>Turn your goals into a plan.</h3>
+
+                    <p>
+                        Choose a career to discover the skills,
+                        topics and projects you can work towards.
+                    </p>
+
+                    <label for="planCareer">
+                        Choose your career
+                    </label>
+
+                    <select id="planCareer">
+
+                        <option value="Software Developer">
+                            Software Developer
+                        </option>
+
+                        <option value="Data Analyst">
+                            Data Analyst
+                        </option>
+
+                        <option value="AI/ML Engineer">
+                            AI/ML Engineer
+                        </option>
+
+                        <option value="Web Developer">
+                            Web Developer
+                        </option>
+
+                        <option value="UI/UX Designer">
+                            UI/UX Designer
+                        </option>
+
+                        <option value="Cybersecurity Analyst">
+                            Cybersecurity Analyst
+                        </option>
+
+                        <option value="Cloud Engineer">
+                            Cloud Engineer
+                        </option>
+
+                    </select>
+
+                    <button
+                        type="button"
+                        onclick="generateLearningPlan()">
+
+                        Create my learning plan →
+
+                    </button>
+
+                    <div
+                        id="learningPlanResult"
+                        aria-live="polite">
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- 6. AI CAREER ASSISTANT -->
+            <section class="chatbot-section" id="chatbot">
+
+                <div class="chatbot-intro">
+
+                    <span class="eyebrow">
+                        A LITTLE HELP ALONG THE WAY
+                    </span>
+
+                    <h2>
+                        Questions about your future?
+                    </h2>
+
+                    <p>
+                        Sometimes you just need someone to help you
+                        think things through. Ask our Career Assistant
+                        about careers, skills or learning paths.
+                    </p>
+
+                    <div class="assistant-status">
+                        <span class="status-dot"></span>
+                        Your Career Assistant is here
+                    </div>
+
+                </div>
+
+
+                <!-- CHATBOT -->
+                <div class="chatbot">
+
+                    <div class="chat-header">
+
+                        <div class="assistant-avatar">
+                            ✳
+                        </div>
+
+                        <div>
+                            <h3>Career Companion</h3>
+                            <p>Here to help you explore.</p>
+                        </div>
+
+                        <span class="chat-status">
+                            AUTOMATED
+                        </span>
+
+                    </div>
+
+
+                    <div class="chat-container">
+
+                        <div
+                            id="chatMessages"
+                            aria-live="polite">
+
+                            <div class="bot-message">
+                                Hello! Welcome to your career space.
+                                What would you like to explore today?
+                            </div>
+
+                        </div>
+
+
+                        <div class="chat-input">
+
+                            <input
+                                type="text"
+                                id="userMessage"
+                                placeholder="Type your question here..."
+                                aria-label="Type your message">
+
+                            <button
+                                type="button"
+                                onclick="sendMessage()">
+
+                                Send →
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- 7. ABOUT -->
+            <section class="about" id="about">
+
+                <div class="about-content">
+
+                    <span class="eyebrow">
+                        A NOTE FROM US
+                    </span>
+
+                    <h2>
+                        Your future isn't a race.<br>
+                        It's a journey of discovery.
+                    </h2>
+
+                    <p>
+                        CareerGuide was created to help students
+                        understand their strengths, discover new
+                        possibilities and take meaningful steps
+                        towards their goals.
+                    </p>
+
+                    <a href="#assessment" class="btn">
+                        Start your journey →
+                    </a>
+
+                </div>
+
+
+               <div class="about-decoration">
+    <span class="about-signature">S</span>
+</div>
+
+            </section>
+
+
+            <!-- 8. FOOTER -->
+            <footer class="footer">
+
+                <a href="#home" class="brand">
+
+                    <span class="brand-mark">C.</span>
+
+                    <span>
+                        career<span class="brand-light">guide</span>
+                    </span>
+
+                </a>
+
+                <p>
+                    Helping you find your direction,
+                    one step at a time.
+                </p>
+
+                <a href="#home">
+                    Back to top ↑
+                </a>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
